@@ -159,6 +159,7 @@ section { padding: 96px 0; }
   color: var(--negro-verde);
   position: relative;
   padding: 6px 0;
+  white-space: nowrap;
 }
 
 .nav a::after {
@@ -531,8 +532,13 @@ section { padding: 96px 0; }
   .footer .container { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 720px) {
-  .nav, .header-acciones .btn-secundario { display: none; }
+/* Menú: se compacta en pantallas medianas y pasa a menú desplegable antes de que los enlaces se amontonen */
+@media (max-width: 1440px) {
+  .nav { gap: 26px; }
+}
+
+@media (max-width: 1100px) {
+  .nav { display: none; }
   .menu-toggle { display: flex; }
 
   .nav.abierto {
@@ -546,6 +552,10 @@ section { padding: 96px 0; }
     border-bottom: 1px solid var(--menta-palido);
     box-shadow: var(--sombra);
   }
+}
+
+@media (max-width: 720px) {
+  .header-acciones .btn-secundario { display: none; }
 
   .hero { padding: 110px 0 80px; }
   .hero h1 { font-size: 2.1rem; }
@@ -684,4 +694,41 @@ section { padding: 96px 0; }
   .legal-grid { grid-template-columns: 1fr; }
   .page-header { padding: 110px 0 56px; }
   .page-header h1 { font-size: 1.8rem; }
+}
+
+/* ===========================
+   Control social ambiental — columnas de opinión
+   =========================== */
+.columna {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid var(--menta-palido);
+  border-radius: var(--radio);
+  padding: 44px 48px;
+  box-shadow: 0 4px 16px rgba(15,46,40,0.06);
+}
+.columna-titulo { font-size: 1.9rem; line-height: 1.25; margin: 14px 0 8px; color: var(--verde-oscuro); }
+.columna-meta { color: #6c8079; font-size: 0.92rem; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--menta-palido); }
+.columna-cuerpo { color: #33443b; font-size: 1.02rem; line-height: 1.75; }
+.columna-cuerpo p { margin-bottom: 16px; }
+.columna-cuerpo h2 { font-size: 1.35rem; color: var(--verde-oscuro); margin: 36px 0 14px; }
+.columna-cuerpo ul, .columna-cuerpo ol { margin: 0 0 18px 22px; }
+.columna-cuerpo ul { list-style: disc; }
+.columna-cuerpo ol { list-style: decimal; }
+.columna-cuerpo li { margin-bottom: 10px; padding-left: 4px; }
+.columna-cuerpo a { color: var(--verde-oscuro); text-decoration: underline; text-underline-offset: 2px; }
+.columna-tabla { overflow-x: auto; margin: 8px 0 22px; }
+.columna-tabla table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.columna-tabla th, .columna-tabla td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--menta-palido); }
+.columna-tabla th { background: var(--verde-palido); color: var(--verde-oscuro); font-family: var(--fuente-titulo); font-weight: 600; }
+.columna-tabla td:first-child { white-space: nowrap; font-weight: 600; color: var(--verde-oscuro); }
+.columna-firma { font-family: var(--fuente-titulo); font-weight: 600; color: var(--verde-oscuro); margin-top: 28px; }
+.columna-cuerpo .columna-fuentes-titulo { font-size: 1.05rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--menta-palido); }
+.columna-fuentes-titulo + ul { font-size: 0.9rem; color: #4c5c54; }
+
+@media (max-width: 720px) {
+  .columna { padding: 28px 20px; }
+  .columna-titulo { font-size: 1.5rem; }
+  .columna-tabla td:first-child { white-space: normal; }
 }
