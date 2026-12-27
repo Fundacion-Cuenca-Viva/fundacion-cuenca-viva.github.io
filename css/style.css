@@ -22,6 +22,7 @@
   --fondo-banda-fin: #0c5443;
   --fondo-pie: #1A2A1A;
   --texto-medio: #3d4f47;
+  --texto-columna: #33443b;
   --texto-suave: #4c5c54;
   --texto-tenue: #6c8079;
   --sobre-verde: #fff;            /* texto sobre botones verdes */
@@ -59,6 +60,7 @@
     --fondo-banda-fin: #0A3D31;
     --fondo-pie: #0A120F;
     --texto-medio: #C3D2CA;
+    --texto-columna: #D0DDD6;
     --texto-suave: #B4C5BC;
     --texto-tenue: #9DB0A6;
     --sobre-verde: #0B1F18;
@@ -643,12 +645,13 @@ section { padding: 96px 0; }
   .footer .container { grid-template-columns: 1fr 1fr; }
 }
 
-/* Menú: se compacta en pantallas medianas y pasa a menú desplegable antes de que los enlaces se amontonen */
-@media (max-width: 1440px) {
-  .nav { gap: 26px; }
+/* Menú: se compacta para que quepan seis enlaces en una línea y pasa a menú desplegable antes de que los enlaces se amontonen */
+@media (min-width: 1186px) {
+  .header-acciones .btn { padding: 12px 20px; }
+  .nav { gap: 20px; }
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1185px) {
   .nav { display: none; }
   .menu-toggle { display: flex; }
 
@@ -813,15 +816,15 @@ section { padding: 96px 0; }
 .columna {
   max-width: 760px;
   margin: 0 auto;
-  background: #fff;
+  background: var(--superficie);
   border: 1px solid var(--menta-palido);
   border-radius: var(--radio);
   padding: 44px 48px;
   box-shadow: 0 4px 16px rgba(15,46,40,0.06);
 }
 .columna-titulo { font-size: 1.9rem; line-height: 1.25; margin: 14px 0 8px; color: var(--verde-oscuro); }
-.columna-meta { color: #6c8079; font-size: 0.92rem; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--menta-palido); }
-.columna-cuerpo { color: #33443b; font-size: 1.02rem; line-height: 1.75; }
+.columna-meta { color: var(--texto-tenue); font-size: 0.92rem; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--menta-palido); }
+.columna-cuerpo { color: var(--texto-columna); font-size: 1.02rem; line-height: 1.75; }
 .columna-cuerpo p { margin-bottom: 16px; }
 .columna-cuerpo h2 { font-size: 1.35rem; color: var(--verde-oscuro); margin: 36px 0 14px; }
 .columna-cuerpo ul, .columna-cuerpo ol { margin: 0 0 18px 22px; }
@@ -836,7 +839,7 @@ section { padding: 96px 0; }
 .columna-tabla td:first-child { white-space: nowrap; font-weight: 600; color: var(--verde-oscuro); }
 .columna-firma { font-family: var(--fuente-titulo); font-weight: 600; color: var(--verde-oscuro); margin-top: 28px; }
 .columna-cuerpo .columna-fuentes-titulo { font-size: 1.05rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--menta-palido); }
-.columna-fuentes-titulo + ul { font-size: 0.9rem; color: #4c5c54; }
+.columna-fuentes-titulo + ul { font-size: 0.9rem; color: var(--texto-suave); }
 
 @media (max-width: 720px) {
   .columna { padding: 28px 20px; }
