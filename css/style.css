@@ -825,7 +825,8 @@ section { padding: 96px 0; }
 .columna-titulo { font-size: 1.9rem; line-height: 1.25; margin: 14px 0 8px; color: var(--verde-oscuro); }
 .columna-meta { color: var(--texto-tenue); font-size: 0.92rem; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--menta-palido); }
 .columna-cuerpo { color: var(--texto-columna); font-size: 1.02rem; line-height: 1.75; }
-.columna-cuerpo p { margin-bottom: 16px; }
+.columna-cuerpo p { margin-bottom: 16px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.columna-cuerpo .columna-firma { text-align: left; }
 .columna-cuerpo h2 { font-size: 1.35rem; color: var(--verde-oscuro); margin: 36px 0 14px; }
 .columna-cuerpo ul, .columna-cuerpo ol { margin: 0 0 18px 22px; }
 .columna-cuerpo ul { list-style: disc; }
