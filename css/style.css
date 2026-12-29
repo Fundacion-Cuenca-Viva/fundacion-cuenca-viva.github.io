@@ -847,3 +847,17 @@ section { padding: 96px 0; }
   .columna-titulo { font-size: 1.5rem; }
   .columna-tabla td:first-child { white-space: normal; }
 }
+
+/* Documentos descargables en Control social */
+.documentos-caso { margin-top: 40px; }
+.documentos-lista { margin-top: 8px; }
+.documentos-lista li {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 18px 0; border-top: 1px solid var(--menta-palido);
+}
+.documentos-lista strong { display: block; font-family: var(--fuente-titulo); color: var(--verde-oscuro); margin-bottom: 4px; }
+.documentos-lista span { display: block; color: var(--texto-suave); font-size: 0.92rem; line-height: 1.5; }
+.documentos-lista .btn { flex-shrink: 0; }
+@media (max-width: 720px) {
+  .documentos-lista li { flex-direction: column; align-items: flex-start; }
+}
