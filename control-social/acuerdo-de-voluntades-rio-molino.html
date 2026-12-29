@@ -15,7 +15,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="../js/tema.js"></script>
+<link rel="stylesheet" href="../js/leaflet/leaflet.css">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mapa-cuenca.css">
 <link rel="canonical" href="https://fundacioncuencaviva.org.co/control-social/acuerdo-de-voluntades-rio-molino">
 </head>
 <body>
@@ -83,6 +85,7 @@
 <nav class="acuerdo-indice" aria-label="Secciones de la página">
   <div class="container">
     <a href="#que-es">Qué es</a>
+    <a href="#mapa">Mapa de la cuenca</a>
     <a href="#origen">De dónde nace</a>
     <a href="#obliga">Por qué obliga</a>
     <a href="#compromisos">12 compromisos</a>
@@ -110,6 +113,15 @@
         <img src="../images/acuerdo-sobrevuelo-valle.jpg" width="1800" height="891" loading="lazy" alt="Vista aérea de un valle verde con potreros, bosque y un río que serpentea entre los árboles">
         <figcaption>Sobrevuelo del 23 de diciembre de 2026. Foto: Fundación Cuenca Viva.</figcaption>
       </figure>
+  </div>
+</section>
+
+<section id="mapa">
+  <div class="container">
+    <h2>La cuenca en el mapa</h2>
+    <p>Este es el territorio que el Acuerdo busca cuidar. Activa una capa a la vez y recorre el río desde la montaña hasta su encuentro con el Cauca.</p>
+    <div class="mapa-cuenca" data-base="../"><p class="mc-aviso">Cargando el mapa de la cuenca…</p></div>
+    <noscript><p>Para ver el mapa interactivo activa JavaScript en tu navegador.</p></noscript>
   </div>
 </section>
 
@@ -393,5 +405,7 @@
 </footer>
 
 <script src="../js/script.js"></script>
+<script src="../js/leaflet/leaflet.js"></script>
+<script src="../js/mapa-cuenca.js"></script>
 </body>
 </html>
